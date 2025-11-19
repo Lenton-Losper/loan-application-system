@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './styles/minimalist.css';
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f9fafb; /* gray-50 */
+  font-size: 14px;
+  color: #1f2937; /* gray-800 */
+}
+
+@layer base {
+  /* Application-wide font size adjustments */
+  h1 {
+    @apply text-xl font-medium text-gray-800;
+  }
+
+  h2 {
+    @apply text-lg font-medium text-gray-800;
+  }
+
+  h3 {
+    @apply text-base font-medium text-gray-700;
+  }
+  
+  a {
+    @apply text-blue-600 hover:text-blue-700;
+  }
+}
+
+@layer components {
+  .text-label {
+    @apply text-xs font-medium text-gray-500;
+  }
+
+  .text-value {
+    @apply text-sm text-gray-800;
+  }
+
+  .text-secondary {
+    @apply text-xs text-gray-500;
+  }
+
+  /* Button styles */
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md font-medium transition-all;
+    @apply focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500;
+  }
+
+  .btn-sm {
+    @apply px-2.5 py-1 text-xs;
+  }
+
+  .btn-md {
+    @apply px-3.5 py-2 text-sm;
+  }
+
+  .btn-lg {
+    @apply px-5 py-2.5 text-base;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 shadow-sm;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-100 text-gray-800 hover:bg-gray-200 border border-gray-200;
+  }
+
+  .btn-outline {
+    @apply bg-white text-blue-600 hover:bg-blue-50 border border-blue-200;
+  }
+
+  .btn-text {
+    @apply bg-transparent text-blue-600 hover:bg-blue-50 hover:text-blue-700;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-white rounded-lg border border-gray-100 shadow-sm p-5;
+  }
+}

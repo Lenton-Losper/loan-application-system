@@ -1,0 +1,15 @@
+{
+  "name": "koniza-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server/index.js",
+    "start:server": "cd server && npm start"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "stream-buffers": "^3.0.3"
+  }
+}

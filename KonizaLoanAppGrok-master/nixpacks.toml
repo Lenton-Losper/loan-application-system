@@ -1,0 +1,11 @@
+[phases.setup]
+	cmds = []
+
+[phases.install]
+  cmds = [
+    "npm ci",
+    "cd server && npm install && cd .."
+  ]
+
+[start]
+  cmd = "cd server && npm start"

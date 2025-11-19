@@ -1,0 +1,252 @@
+.responsive-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Desktop View */
+.desktop-view {
+  display: block;
+  width: 100%;
+}
+
+.responsive-table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: separate;
+  border-spacing: 0 4px;
+}
+
+.responsive-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #4a5568;
+  background: linear-gradient(to right, #e6f0ff, #d1e6ff);
+  white-space: nowrap;
+}
+
+.responsive-table th:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.responsive-table th:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.responsive-table td {
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+.responsive-table tbody tr {
+  transition: all 0.2s ease;
+}
+
+.responsive-table tbody tr:hover {
+  background-color: #ebf4ff !important;
+}
+
+.responsive-table tr.even-row {
+  background-color: #f8fafc;
+}
+
+.responsive-table tr.odd-row {
+  background-color: #ffffff;
+}
+
+.responsive-table tbody tr td:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  font-weight: 500;
+}
+
+.responsive-table tbody tr td:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* Action Buttons */
+.actions-cell {
+  white-space: nowrap;
+}
+
+.actions-container {
+  display: flex;
+  gap: 8px;
+}
+
+.action-button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #3182ce;
+  color: white;
+}
+
+.action-button:hover {
+  background-color: #2c5282;
+}
+
+.action-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.action-button .action-icon {
+  margin-right: 4px;
+}
+
+/* Mobile Card View - hidden on desktop */
+.mobile-view {
+  display: none;
+}
+
+/* Empty state and loading */
+.responsive-table-empty {
+  padding: 48px;
+  text-align: center;
+  color: #718096;
+  background-color: #f7fafc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.responsive-table-loading {
+  padding: 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #718096;
+}
+
+.spinner {
+  border: 3px solid #e2e8f0;
+  border-top: 3px solid #3182ce;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive styling for mobile devices */
+@media (max-width: 768px) {
+  .desktop-view {
+    display: none;
+  }
+  
+  .mobile-view {
+    display: block;
+  }
+  
+  .data-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .data-card.even-row {
+    background-color: #f8fafc;
+  }
+  
+  .data-card.odd-row {
+    background-color: #ffffff;
+  }
+  
+  .card-field {
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .card-label {
+    font-size: 0.8rem;
+    color: #718096;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+  
+  .card-value {
+    font-size: 1rem;
+  }
+  
+  .card-actions {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    position: relative;
+  }
+  
+  .actions-toggle {
+    width: 100%;
+    background-color: #edf2f7;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    color: #4a5568;
+    cursor: pointer;
+  }
+  
+  .actions-dropdown {
+    position: absolute;
+    top: calc(100% - 6px);
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    z-index: 10;
+    overflow: hidden;
+  }
+  
+  .mobile-action-button {
+    width: 100%;
+    text-align: left;
+    padding: 12px 16px;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .mobile-action-button:last-child {
+    border-bottom: none;
+  }
+  
+  .mobile-action-button:hover {
+    background-color: #f7fafc;
+  }
+  
+  .mobile-action-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  .action-icon {
+    margin-right: 8px;
+  }
+}

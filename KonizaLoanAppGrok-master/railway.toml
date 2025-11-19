@@ -1,0 +1,14 @@
+# Railway build and runtime configuration to ensure native modules are properly rebuilt
+
+# Disable auto-detection for the build and force Node.js
+[build]
+builder = "nixpacks"
+
+# Configure the build to ensure bcrypt is rebuilt properly
+[build.env]
+# Set to force native modules to rebuild
+BCRYPT_FORCE_REBUILD = "true"
+# Ensure unsafe permissions are allowed for npm rebuild commands
+NPM_CONFIG_UNSAFE_PERM = "true"
+# Control the Node.js version to match your local environment
+NODE_VERSION = "18.x"

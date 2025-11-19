@@ -1,0 +1,85 @@
+/* Global font size for the entire application */
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* Typography scale */
+h1 {
+  font-size: 1.5rem; /* 21px */
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-size: 1.25rem; /* 17.5px */
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+h3 {
+  font-size: 1.125rem; /* 15.75px */
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+p, span, div, td, th, li, label, input, select, textarea {
+  font-size: 0.875rem; /* 12.25px */
+}
+
+.text-small {
+  font-size: 0.75rem; /* 10.5px */
+}
+
+/* Button styling with smaller font */
+button, .btn {
+  font-size: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  font-weight: 500;
+}
+
+/* Table text */
+table {
+  font-size: 0.75rem;
+}
+
+/* Form labels */
+label, .form-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Secondary text like metadata, dates, etc. */
+.text-secondary {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Document cards specific styling */
+.document-card .document-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.document-card .document-path {
+  font-size: 0.75rem;
+}
+
+.document-card .document-id {
+  font-size: 0.75rem;
+  color: #3b82f6;
+}
+
+/* Original App styles - keep these */
+.App {
+  text-align: center;
+}
+
+.App-link {
+  color: #61dafb;
+}
