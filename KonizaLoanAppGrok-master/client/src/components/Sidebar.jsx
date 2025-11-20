@@ -20,8 +20,8 @@ import {
   List
 } from 'lucide-react';
 
-const Sidebar = ({ onCloseMobile }) => {
-  const { user, setUser } = useContext(AuthContext);
+  const Sidebar = ({ onCloseMobile }) => {
+    const { user, logout: contextLogout } = useContext(AuthContext);
   const navigate = useNavigate();
   const location = useLocation();
   const [collapsed, setCollapsed] = useState(false);
@@ -33,14 +33,13 @@ const Sidebar = ({ onCloseMobile }) => {
     }
   };
 
-  const logout = () => {
-    localStorage.removeItem('token');
-    setUser(null);
-    navigate('/login');
-    if (onCloseMobile) {
-      onCloseMobile();
-    }
-  };
+    const handleLogout = () => {
+      contextLogout?.('manual');
+      navigate('/login');
+      if (onCloseMobile) {
+        onCloseMobile();
+      }
+    };
 
   const links = [
     // Dashboard visible to all authenticated users
@@ -141,8 +140,8 @@ const Sidebar = ({ onCloseMobile }) => {
           })}
         {user && (
           <div className="pt-4 mt-4 border-t border-gray-100">
-            <button
-              onClick={logout}
+              <button
+                onClick={handleLogout}
               title={collapsed ? 'Logout' : ''}
               className="flex items-center gap-3 px-3 py-2 rounded-md text-sm w-full hover:bg-gray-50 text-gray-600 hover:text-gray-900"
             >
